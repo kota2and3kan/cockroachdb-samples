@@ -1,5 +1,7 @@
 # Run benchmark tool (TPC-C)
 
+> **Note:** This sample requires a CockroachDB deployment in a local k8s. See the [README](../../README.md) in the repository root for setup instructions.
+
 ## Initialize TPC-C tables
 
 ```console
