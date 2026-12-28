@@ -1,5 +1,7 @@
 # See execution plan by using `EXPLAIN` and `EXPLAIN ANALYZE` with TPC-C tables
 
+> **Note:** This sample requires a CockroachDB deployment in a local k8s. See the [README](../../README.md) in the repository root for setup instructions.
+
 ## Initialize TPC-C tables
 
 ```console
